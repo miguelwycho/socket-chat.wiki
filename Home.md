@@ -4,5 +4,5 @@
 ![login_page](https://ibb.co/eZP66J)
 
 ## Chat
-![chat-page](https://ibb.co/dRVURJ)
+![chat-page](https://image.ibb.co/cdU0Yy/chat_web_chat.png)
 
